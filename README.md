@@ -88,6 +88,3 @@ python main.py -gpu 1 -option [BASE / LR / CT] -task [TRAIN / TEST] -data_task [
 **3) Comparison with vanilla transformer on various datasets**
 
 ![image](https://user-images.githubusercontent.com/76892989/204668118-d33b8dff-e939-422e-9c6e-88d00b6856d9.png)
-
-## Contact
-cocoro357@cau.ac.kr
